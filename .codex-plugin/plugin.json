@@ -1,0 +1,27 @@
+{
+  "name": "amp-control",
+  "version": "0.1.2",
+  "description": "Local Windows MCP server for configured CubeCoders AMP instances.",
+  "author": {
+    "name": "brian-dabrowski"
+  },
+  "skills": "./skills/",
+  "mcpServers": "./.mcp.json",
+  "interface": {
+    "displayName": "AMP Control",
+    "shortDescription": "Inspect and control AMP",
+    "longDescription": "Inspect CubeCoders AMP instances and perform explicitly requested lifecycle operations through a local MCP server with fail-closed active-user protections.",
+    "developerName": "brian-dabrowski",
+    "category": "Developer Tools",
+    "capabilities": [
+      "Interactive",
+      "Read",
+      "Write"
+    ],
+    "defaultPrompt": [
+      "Check the status of my AMP instances.",
+      "Run an AMP action preflight and explain any blockers.",
+      "Safely start or stop an AMP instance."
+    ]
+  }
+}

@@ -1,0 +1,11 @@
+interface:
+  display_name: "AMP Instance Control"
+  short_description: "Safely inspect and control AMP instances"
+  default_prompt: "Use $amp-instance-control to inspect an AMP instance and safely perform an explicitly requested lifecycle operation."
+
+dependencies:
+  tools:
+    - type: "mcp"
+      value: "amp_control"
+      description: "Bundled local AMP control tools"
+      transport: "stdio"

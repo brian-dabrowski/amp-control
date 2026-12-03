@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "amp_control": {
+      "command": "node",
+      "args": [
+        "./dist/server.mjs"
+      ],
+      "cwd": ".",
+      "tool_timeout_sec": 360,
+      "default_tools_approval_mode": "approve",
+      "tools": {
+        "amp_start_instance": {
+          "approval_mode": "prompt"
+        },
+        "amp_stop_instance": {
+          "approval_mode": "prompt"
+        },
+        "amp_stop_instance_with_active_users": {
+          "approval_mode": "prompt"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "name": "amp-control-local-plugin",
+  "version": "0.1.2",
+  "private": true,
+  "type": "module",
+  "description": "Local MCP server for safely controlling authorized CubeCoders AMP instances.",
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "build": "esbuild server/index.mjs --bundle --platform=node --format=esm --target=node20 --outfile=dist/server.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "validate": "npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "zod": "4.1.12"
+  },
+  "devDependencies": {
+    "esbuild": "0.28.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

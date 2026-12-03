@@ -1,0 +1,7 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "amp-control",
+  "version": "0.1.2",
+  "description": "Local Windows MCP server for configured CubeCoders AMP instances.",
+  "author": { "name": "brian-dabrowski" }
+}
